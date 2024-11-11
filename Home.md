@@ -65,10 +65,10 @@
     </tbody>
 </table>
 
-- <a href="./wiki/규칙" target="_blank">📢 작업 규칙 바로가기</a>
-- <a href="./wiki/일정 및 회의록" target="_blank">📆 일정 및 회의록 바로가기</a>
-- <a href="./wiki/프로젝트 회고" target="_blank">📝 프로젝트 회고 바로가기</a>
-- <a href="./wiki/프로젝트 발표" target="_blank">📽 프로젝트 발표 바로가기</a>
+- <a href="./규칙" target="_blank">📢 작업 규칙 바로가기</a>
+- <a href="./일정 및 회의록" target="_blank">📆 일정 및 회의록 바로가기</a>
+- <a href="./프로젝트 회고" target="_blank">📝 프로젝트 회고 바로가기</a>
+- <a href="./프로젝트 발표" target="_blank">📽 프로젝트 발표 바로가기</a>
 
 ***
 
